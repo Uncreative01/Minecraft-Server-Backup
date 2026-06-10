@@ -1,0 +1,36 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:vine": 3,
+      "minecraft:jungle_log": 3
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:sprint_one_cm": 2091,
+      "minecraft:time_since_rest": 4077,
+      "minecraft:walk_one_cm": 2217,
+      "minecraft:total_world_time": 4077,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6135,
+      "minecraft:boat_one_cm": 185912,
+      "minecraft:sneak_time": 2,
+      "minecraft:play_time": 4077,
+      "minecraft:jump": 26,
+      "minecraft:time_since_death": 4077
+    },
+    "minecraft:crafted": {
+      "minecraft:jungle_planks": 12,
+      "minecraft:jungle_boat": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:used": {
+      "minecraft:crafting_table": 1,
+      "minecraft:jungle_boat": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:jungle_log": 3,
+      "minecraft:jungle_boat": 1
+    }
+  },
+  "DataVersion": 4671
+}
